@@ -41,6 +41,7 @@ jobs:
   #  Windows 32bit Qt6 Build (Windows 10 32-bit and newer)
   # ═══════════════════════════════════════════════════════════════════
   build-windows-x86:
+    if: false
     runs-on: windows-2022
     outputs:
       version_string: ${{ steps.version_info.outputs.version_string }}
@@ -470,6 +471,7 @@ jobs:
   #  macOS Universal Qt6 Build
   # ═══════════════════════════════════════════════════════════════════
   build-macos:
+    if: false
     runs-on: macos-15-intel
     outputs:
       version_string: ${{ steps.version_info.outputs.version_string }}
@@ -788,6 +790,7 @@ jobs:
   # ═══════════════════════════════════════════════════════════════════
   # Legacy macOS build for Intel Macs on macOS 12, using Qt 6.8 and a 12.0 deployment target.
   build-macos-legacy-intel:
+    if: false
     runs-on: macos-15-intel
 
     outputs:
@@ -1043,6 +1046,7 @@ jobs:
   #  Linux AppImage Build
   # ═══════════════════════════════════════════════════════════════════
   build-linux-appimage:
+    if: false
     runs-on: ubuntu-22.04
     # Build on 22.04 for maximum glibc portability (AppImages built on
     # older glibc run on newer distros, but not vice-versa).
@@ -1303,6 +1307,7 @@ jobs:
   #  Linux ARM64 AppImage Build (Raspberry Pi OS Trixie 64-bit+)
   # ═══════════════════════════════════════════════════════════════════
   build-linux-arm64-appimage:
+    if: false
     runs-on: ubuntu-24.04-arm
     # The official Qt 6 arm64 binaries are built on Ubuntu 24.04 (glibc
     # 2.39), so this AppImage needs Raspberry Pi OS Trixie (Debian 13) or
