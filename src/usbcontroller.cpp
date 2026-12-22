@@ -45,6 +45,7 @@ usbController::usbController()
     knownDevices.append(USBTYPE(MiraBox293, 0x5500, 0x1001, 0x0000, 0x0000,15,0,0,0,512,100));
     knownDevices.append(USBTYPE(MiraBox293S, 0x5548, 0x6670, 0x0001, 0xffa0,15,0,0,0,512,85)); // Boot logo 854 x 480.
     knownDevices.append(USBTYPE(MiraBoxN3, 0x6603, 0x1003, 0x0001, 0xffa0,12,0,3,0,1024,72,6));
+	knownDevices.append(USBTYPE(MiraBoxN3_DIY, 0x5548, 0x1001, 0x0001, 0xffa0,12,0,3,0,1024,72,6)); // Similar to MiraBoxN3 
     knownDevices.append(USBTYPE(AjazzAKP03, 0x0300, 0x1002, 0x0000, 0x0000,12,0,3,0,1024,72,6)); // Similar to MiraBoxN3
 }
 
